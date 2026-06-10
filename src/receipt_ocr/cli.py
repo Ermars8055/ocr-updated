@@ -48,6 +48,7 @@ def main():
                     "item_name": "string",
                     "item_quantity": "number",
                     "item_price": "number",
+                    "hsn_sac": "string",
                 }
             ],
         }
